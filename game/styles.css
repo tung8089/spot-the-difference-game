@@ -1,0 +1,45 @@
+/* The Twin Atlas page shell: a deep-blue chart table the canvas rests on. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: radial-gradient(1200px 700px at 50% 38%, #1d3352 0%, #101d2e 62%, #0a141f 100%);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+#game {
+  width: min(1280px, 100vw, calc(100vh * 16 / 9));
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(232, 179, 75, 0.35);
+  cursor: crosshair;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#fallback {
+  display: none;
+  color: #f6ecd7;
+  text-align: center;
+}
+
+.no-js #fallback {
+  display: block;
+}
